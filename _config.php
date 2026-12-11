@@ -1,5 +1,6 @@
 <?php
 
+use SilverStripe\Core\Convert;
 use SilverStripe\SiteConfig\SiteConfig;
 use SilverStripe\View\Parsers\ShortcodeParser;
 
@@ -23,10 +24,13 @@ ShortcodeParser::get('default')->register('ConsentLink', function ($arguments, $
     }
 
     if ($siteConfig->CookieIsActive) {
+        // same (localised) label as the banner button, so it is maintained in one place
+        $label = $siteConfig->ConsentNoticeLearnMore ?: _t('Kraftausdruck\KlaroCookie.ConsentNoticeLearnMore', 'Cookie settings');
+
         $Linkstring = sprintf(
             '%s<a href="#klaro" onClick="klaro.show();return false;">%s</a>%s',
             $beforeText,
-            _t('Kraftausdruck\KlaroCookie.MODALLINK', 'Cookie settings'),
+            Convert::raw2xml($label),
             $afterText
         );
     }

@@ -102,7 +102,7 @@ class KlaroDefaults extends BuildTask
         // Override with custom SilverStripe translations if available
         $customDefaults = [
             'ConsentNoticeOK' => _t('Kraftausdruck\KlaroCookie.ConsentNoticeOK', "That's ok"),
-            'ConsentNoticeLearnMore' => _t('Kraftausdruck\KlaroCookie.ConsentNoticeLearnMore', 'Let me choose'),
+            'ConsentNoticeLearnMore' => _t('Kraftausdruck\KlaroCookie.ConsentNoticeLearnMore', 'Cookie settings'),
             'ConsentNoticeTitle' => _t('Kraftausdruck\KlaroCookie.ConsentNoticeTitle', 'Cookie Consent'),
             'ConsentNoticeDescription' => _t('Kraftausdruck\KlaroCookie.ConsentNoticeDescription', 'Hi! Could we please enable some additional services for {purposes}? You can always change or withdraw your consent later.'),
             'ConsentModalTitle' => _t('Kraftausdruck\KlaroCookie.ConsentModalTitle', 'Services we would like to use'),
